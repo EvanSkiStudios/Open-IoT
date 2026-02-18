@@ -1,7 +1,20 @@
 # Open IoT
-Open IoT is a project that enables manual control of IoT devices without relying on proprietary apps or commercial smart hub hardware.  
-Using Python scripts, users can configure and control compatible IoT devices directly, providing a flexible and transparent approach to device management.  
+Open IoT is an open-source project that provides a flexible framework for controlling IoT devices using Python.   
+It allows users to configure, manage, and automate compatible smart devices without relying on proprietary apps or commercial smart hubs.  
 
 # Project Goal
-The goal of this project is to provide an open-source smart hub framework for controlling IoT devices.    
-The system is designed to run on devices such as a Raspberry Pi, executing Python scripts to manage and automate connected IoT devices.  
+The goal of Open IoT is to create a platform for building a DIY smart hub.    
+It can run on low-cost devices such as a Raspberry Pi, executing Python scripts to monitor and control connected IoT devices.    
+
+# Features
+
+- Manual control of IoT devices via Python  
+- Support for a wide range of compatible devices  
+- Open-source and fully configurable  
+- Lightweight and suitable for embedded hardware  
+
+# Benefits
+
+- Retain full control of your smart devices  
+- Avoid dependency on vendor-specific apps  
+- Customize automation scripts to your needs  
